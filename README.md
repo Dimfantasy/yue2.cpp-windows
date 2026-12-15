@@ -12,8 +12,8 @@ build is compiled from upstream at the commit named in its release notes.
 
 | Asset | Backend | Size | Notes |
 |---|---|---|---|
-| `yue2-server-vulkan-cpu-win64.zip` | Vulkan + CPU | ~14 MB | Runs on any GPU vendor (and CPU); no NVIDIA runtime needed |
-| `yue2-server-cuda13-win64.zip` | CUDA 13 + CPU | ~500 MB | Fastest on NVIDIA; needs an R580+ driver. Most of the size is `cublasLt64_13.dll` (476 MB) |
+| `yue2-server-vulkan-cpu-win64.zip` | Vulkan + CPU | ~16 MB | Runs on any GPU vendor (and CPU); no NVIDIA runtime needed |
+| `yue2-server-cuda13-win64.zip` | CUDA 13 + CPU | ~660 MB | Fastest on NVIDIA; needs an R580+ driver. Most of the size is `cublasLt64_13.dll` (476 MB) |
 
 Each zip unpacks flat into one folder:
 
